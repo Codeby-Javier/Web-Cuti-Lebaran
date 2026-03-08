@@ -1,0 +1,24 @@
+{
+  "app_title": "Pengajuan Cuti Lebaran",
+  "welcome_text": "✨ Selamat datang! Ajukan cuti Lebaran Anda dengan mudah ✨",
+  "footer_text": "🌙 Selamat Hari Raya Idul Fitri - Mohon Maaf Lahir & Batin 🌙",
+  "primary_color": "#065f46",
+  "secondary_color": "#ffffff",
+  "accent_color": "#fbbf24",
+  "text_color": "#1f2937",
+  "button_color": "#059669",
+  "font_family": "Poppins",
+  "font_size": 16,
+  "departments": [
+    "IT",
+    "HR", 
+    "Finance",
+    "Marketing",
+    "Operations"
+  ],
+  "status_options": [
+    "Menunggu",
+    "Disetujui",
+    "Ditolak"
+  ]
+}
